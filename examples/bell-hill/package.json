@@ -1,0 +1,28 @@
+{
+  "name": "bell-hill",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "bots": "node bots.mjs",
+    "playtest": "node playtest.mjs"
+  },
+  "dependencies": {
+    "postprocessing": "6.39.6",
+    "three": "0.185.1",
+    "three.quarks": "0.18.0"
+  },
+  "devDependencies": {
+    "@types/three": "~0.185.0",
+    "playwright": "1.66.1",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}

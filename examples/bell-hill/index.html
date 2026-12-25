@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Bell Hill</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#aab4c4;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;position:fixed;inset:0}
+#hud{position:fixed;inset:0;pointer-events:none;color:#fff;font:700 18px/1.2 "Trebuchet MS",system-ui,sans-serif;text-shadow:0 2px 10px #14204088}
+#size{position:absolute;left:50%;top:max(20px,env(safe-area-inset-top));transform:translateX(-50%);font-size:clamp(34px,5vw,58px);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#way{position:absolute;right:26px;top:50%;height:min(46vh,320px);width:4px;border-radius:4px;background:#ffffff55;transform:translateY(-50%)}
+#way i{position:absolute;left:50%;width:18px;height:18px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 1px 6px #1424}
+#way b{position:absolute;left:50%;bottom:-13px;width:22px;height:22px;transform:translateX(-50%);border-radius:50% 50% 20% 20%;background:#ffc14a}
+#msg{position:absolute;left:0;right:0;bottom:14%;text-align:center;font-size:clamp(20px,2.6vw,32px);transition:opacity .25s}
+#msg small{display:block;font-size:.6em;margin-top:.5em;opacity:.85}
+</style>
+</head>
+<body>
+<div id="hud"><div id="size"></div><div id="way"><i></i><b></b></div><div id="msg"></div></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
