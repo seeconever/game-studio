@@ -130,7 +130,7 @@ These pictures only explain the steps. We made them from the still of cartridge 
 | [`SKILL.md`](skills/game-studio/SKILL.md) | the whole studio in one file: machine check, the 18 repos, versions that fit together, bots that test the fun, feel in numbers, a playtest script, fixes |
 | [`examples/`](examples) | 3 briefs ready to paste: [Green Room](examples/02-green-room.md), [Train Surfer](examples/12-train-surfer.md), [Petal Blade](examples/13-petal-blade.md). And one small game with its code: [Bell Hill](examples/bell-hill) |
 
-The other 15 briefs are **not** in this repo. They are on [the page](https://www.senyo-labs.xyz/game-studio), free, behind two steps: paste the link to our post, then follow.
+The other 15 briefs are **not** in this repo. They are on [the page](https://www.senyo-labs.xyz/game-studio), free, behind two steps: paste the link to [our post](https://x.com/seeconvm/status/2136567712310792539), then follow.
 
 **What it cannot do:** one chat gives you a small good game, not a big studio title. Claude cannot feel the controls or hear the sound, so you have to play too.
 
